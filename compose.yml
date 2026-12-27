@@ -32,5 +32,6 @@ services:
     volumes:
       - ./data:/data                               # Bind mount for real files on disk
       - ./plugins.txt:/extras/plugins.txt:ro       # list of plugins to install
+      - ./bluemap-core.conf:/data/plugins/BlueMap/core.conf:ro
       - ./scripts:/scripts
     restart: unless-stopped
