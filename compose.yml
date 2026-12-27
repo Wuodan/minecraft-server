@@ -18,7 +18,7 @@ services:
       SPAWN: "-34,122,-26"
       # list of plugins to install
       PLUGINS_FILE: /extras/plugins.txt
-      PRE_START_SCRIPT: /scripts/initialize-bluemap.sh
+      # PRE_START_SCRIPT: /scripts/initialize-bluemap.sh
       # Admin users
       OPS: |
         DeKuen
@@ -34,5 +34,6 @@ services:
       - ./data:/data                               # Bind mount for real files on disk
       - ./plugins.txt:/extras/plugins.txt:ro       # list of plugins to install
       - ./config/bluemap:/config/bluemap:ro
+      - ./config/bluemap/core.conf:/data/plugins/BlueMap/core.conf:ro
       - ./scripts:/scripts
     restart: unless-stopped
