@@ -1,1 +1,2 @@
 https://github.com/BlueMap-Minecraft/BlueMap/releases/download/v5.31/bluemap-5.31-paper.jar
+https://github.com/Wuodan/humorous-mc-plugin/releases/download/1.11-alpha02/sneakfart-1.11-alpha02.jar
