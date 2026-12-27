@@ -9,7 +9,7 @@ services:
     environment:
       EULA: "TRUE"
       TYPE: "PAPER"
-      VERSION: "1.21.4"
+      VERSION: "26.4.1"
       MEMORY: "2G"
       # SEED
       # from https://beebom.com/best-minecraft-seeds/ -> 2. Three Villages and a Cherry Grove
@@ -25,10 +25,10 @@ services:
       ENABLE_RCON: "true"
       RCON_PASSWORD: "change_me"
       # resource pack for custom sounds
-      RESOURCE_PACK: "https://raw.githubusercontent.com/Wuodan/humorous-mc-plugin/custom_sound/fartpack.zip"
-      RESOURCE_PACK_ID: "001c1a9e-5b85-4e0b-a141-9f44a7d945d7"
+      RESOURCE_PACK: "https://github.com/mfletcher2/humorous-mc-plugin/releases/download/1.10/fartpack-1.10.zip"
+      # RESOURCE_PACK_ID: "001c1a9e-5b85-4e0b-a141-9f44a7d945d7"
       RESOURCE_PACK_PROMPT: '{"text":"Do you want to install custom fart sounds?"}'
-      RESOURCE_PACK_SHA1: "9e9ee1c29f7f3e905fc239c9f2ae9ab8359d72c8"
+      RESOURCE_PACK_SHA1: "6921421a69259523b16945ad6d43c06cd44f16a3"
     volumes:
       - ./data:/data                               # Bind mount for real files on disk
       - ./plugins.txt:/extras/plugins.txt:ro       # list of plugins to install
