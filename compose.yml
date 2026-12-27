@@ -26,7 +26,7 @@ services:
       ENABLE_RCON: "true"
       RCON_PASSWORD: "change_me"
       # resource pack for custom sounds
-      RESOURCE_PACK: "https://github.com/Wuodan/humorous-mc-plugin/releases/download/1.11-alpha05/fartpack-1.11-alpha05.zip"
+      RESOURCE_PACK: "https://github.com/Wuodan/humorous-mc-plugin/releases/download/1.11-alpha07/fartpack-1.11-alpha07.zip"
       RESOURCE_PACK_ID: "001c1a9e-5b85-4e0b-a141-9f44a7d945d7"
       RESOURCE_PACK_PROMPT: '{"text":"Do you want to install custom fart sounds?"}'
       RESOURCE_PACK_SHA1: "2ed8c9e8b8545d1a19d1063acef2313ea64f00ba"
